@@ -1,0 +1,176 @@
+{
+  "document_name": "2022-adm-sustainability-report.pdf",
+  "analyzed_at_utc": "2025-01-15T12:00:00Z",
+  "pages": [
+    {
+      "page_number": 1,
+      "dimensions": { "width": 816.0, "height": 1056.0, "unit": "pixel" },
+      "angle": 0.0,
+      "lines": [
+        "ADM 2022 Sustainability Report",
+        "Advancing sustainable solutions for global nutrition",
+        "Report Year: 2022",
+        "Published: March 2023"
+      ],
+      "paragraphs": [
+        {
+          "role": "title",
+          "content": "ADM 2022 Sustainability Report",
+          "bounding_regions": [
+            { "page_number": 1, "polygon": [72.0, 96.0, 744.0, 96.0, 744.0, 156.0, 72.0, 156.0] }
+          ]
+        },
+        {
+          "role": "sectionHeading",
+          "content": "Advancing sustainable solutions for global nutrition",
+          "bounding_regions": [
+            { "page_number": 1, "polygon": [72.0, 180.0, 744.0, 180.0, 744.0, 228.0, 72.0, 228.0] }
+          ]
+        },
+        {
+          "role": "footnote",
+          "content": "Report Year: 2022 | Published: March 2023",
+          "bounding_regions": [
+            { "page_number": 1, "polygon": [72.0, 996.0, 744.0, 996.0, 744.0, 1024.0, 72.0, 1024.0] }
+          ]
+        }
+      ],
+      "tables": [],
+      "selection_marks": [],
+      "barcodes": [],
+      "formulas": [],
+      "images": []
+    },
+    {
+      "page_number": 7,
+      "dimensions": { "width": 816.0, "height": 1056.0, "unit": "pixel" },
+      "angle": 0.0,
+      "lines": [
+        "Goals and Key Performance Indicators",
+        "Climate: Reduce Scope 1 and 2 GHG emissions 25% by 2035",
+        "Water: Reduce freshwater intensity 10% by 2030",
+        "Waste: Achieve 90% diversion from landfill by 2025",
+        "Nutrition: 100% of branded products with nutrition transparency",
+        "2022 Performance Snapshot",
+        "Scope 1 and 2 emissions: 12.4 million tCO2e (baseline 2019: 16.5)",
+        "Freshwater intensity: 6.3 m3/metric ton (baseline 2020: 7.0)",
+        "Landfill diversion: 86% (global ops)",
+        "Products with transparency: 78%"
+      ],
+      "paragraphs": [
+        {
+          "role": "sectionHeading",
+          "content": "Goals and Key Performance Indicators",
+          "bounding_regions": [
+            { "page_number": 7, "polygon": [72.0, 96.0, 744.0, 96.0, 744.0, 132.0, 72.0, 132.0] }
+          ]
+        },
+        {
+          "role": "body",
+          "content": "Climate: Reduce Scope 1 and 2 GHG emissions 25% by 2035; Water: Reduce freshwater intensity 10% by 2030; Waste: Achieve 90% diversion from landfill by 2025; Nutrition: 100% of branded products with nutrition transparency.",
+          "bounding_regions": [
+            { "page_number": 7, "polygon": [72.0, 150.0, 744.0, 150.0, 744.0, 240.0, 72.0, 240.0] }
+          ]
+        },
+        {
+          "role": "sectionHeading",
+          "content": "2022 Performance Snapshot",
+          "bounding_regions": [
+            { "page_number": 7, "polygon": [72.0, 260.0, 744.0, 260.0, 744.0, 292.0, 72.0, 292.0] }
+          ]
+        }
+      ],
+      "tables": [
+        {
+          "row_count": 5,
+          "column_count": 3,
+          "cells": [
+            {"row_index": 0, "column_index": 0, "row_span": 1, "column_span": 1, "content": "KPI", "kind": "columnHeader", "bounding_regions": [{"page_number": 7, "polygon": [72.0, 300.0, 240.0, 300.0, 240.0, 328.0, 72.0, 328.0]}]},
+            {"row_index": 0, "column_index": 1, "row_span": 1, "column_span": 1, "content": "2022 Performance", "kind": "columnHeader", "bounding_regions": [{"page_number": 7, "polygon": [240.0, 300.0, 528.0, 300.0, 528.0, 328.0, 240.0, 328.0]}]},
+            {"row_index": 0, "column_index": 2, "row_span": 1, "column_span": 1, "content": "Target", "kind": "columnHeader", "bounding_regions": [{"page_number": 7, "polygon": [528.0, 300.0, 744.0, 300.0, 744.0, 328.0, 528.0, 328.0]}]},
+
+            {"row_index": 1, "column_index": 0, "row_span": 1, "column_span": 1, "content": "Scope 1 and 2 GHG (tCO2e)", "kind": "content", "bounding_regions": [{"page_number": 7, "polygon": [72.0, 328.0, 240.0, 328.0, 240.0, 356.0, 72.0, 356.0]}]},
+            {"row_index": 1, "column_index": 1, "row_span": 1, "column_span": 1, "content": "12.4 million (baseline 2019: 16.5)", "kind": "content", "bounding_regions": [{"page_number": 7, "polygon": [240.0, 328.0, 528.0, 328.0, 528.0, 356.0, 240.0, 356.0]}]},
+            {"row_index": 1, "column_index": 2, "row_span": 1, "column_span": 1, "content": "25% reduction by 2035", "kind": "content", "bounding_regions": [{"page_number": 7, "polygon": [528.0, 328.0, 744.0, 328.0, 744.0, 356.0, 528.0, 356.0]}]},
+
+            {"row_index": 2, "column_index": 0, "row_span": 1, "column_span": 1, "content": "Freshwater intensity (m3/metric ton)", "kind": "content", "bounding_regions": [{"page_number": 7, "polygon": [72.0, 356.0, 240.0, 356.0, 240.0, 384.0, 72.0, 384.0]}]},
+            {"row_index": 2, "column_index": 1, "row_span": 1, "column_span": 1, "content": "6.3 (baseline 2020: 7.0)", "kind": "content", "bounding_regions": [{"page_number": 7, "polygon": [240.0, 356.0, 528.0, 356.0, 528.0, 384.0, 240.0, 384.0]}]},
+            {"row_index": 2, "column_index": 2, "row_span": 1, "column_span": 1, "content": "10% reduction by 2030", "kind": "content", "bounding_regions": [{"page_number": 7, "polygon": [528.0, 356.0, 744.0, 356.0, 744.0, 384.0, 528.0, 384.0]}]},
+
+            {"row_index": 3, "column_index": 0, "row_span": 1, "column_span": 1, "content": "Landfill diversion", "kind": "content", "bounding_regions": [{"page_number": 7, "polygon": [72.0, 384.0, 240.0, 384.0, 240.0, 412.0, 72.0, 412.0]}]},
+            {"row_index": 3, "column_index": 1, "row_span": 1, "column_span": 1, "content": "86%", "kind": "content", "bounding_regions": [{"page_number": 7, "polygon": [240.0, 384.0, 528.0, 384.0, 528.0, 412.0, 240.0, 412.0]}]},
+            {"row_index": 3, "column_index": 2, "row_span": 1, "column_span": 1, "content": "90% by 2025", "kind": "content", "bounding_regions": [{"page_number": 7, "polygon": [528.0, 384.0, 744.0, 384.0, 744.0, 412.0, 528.0, 412.0]}]},
+
+            {"row_index": 4, "column_index": 0, "row_span": 1, "column_span": 1, "content": "Products with nutrition transparency", "kind": "content", "bounding_regions": [{"page_number": 7, "polygon": [72.0, 412.0, 240.0, 412.0, 240.0, 440.0, 72.0, 440.0]}]},
+            {"row_index": 4, "column_index": 1, "row_span": 1, "column_span": 1, "content": "78%", "kind": "content", "bounding_regions": [{"page_number": 7, "polygon": [240.0, 412.0, 528.0, 412.0, 528.0, 440.0, 240.0, 440.0]}]},
+            {"row_index": 4, "column_index": 2, "row_span": 1, "column_span": 1, "content": "100% by 2025", "kind": "content", "bounding_regions": [{"page_number": 7, "polygon": [528.0, 412.0, 744.0, 412.0, 744.0, 440.0, 528.0, 440.0]}]}
+          ],
+          "spans": [],
+          "bounding_regions": [
+            { "page_number": 7, "polygon": [72.0, 300.0, 744.0, 300.0, 744.0, 440.0, 72.0, 440.0] }
+          ]
+        }
+      ],
+      "selection_marks": [],
+      "barcodes": [],
+      "formulas": [],
+      "images": []
+    },
+    {
+      "page_number": 61,
+      "dimensions": { "width": 816.0, "height": 1056.0, "unit": "pixel" },
+      "angle": 0.0,
+      "lines": [
+        "Task Force on Climate-related Financial Disclosures (TCFD) Index",
+        "Governance: Board oversight of climate-related risks and opportunities",
+        "Strategy: Climate scenarios assessed for resilience",
+        "Risk Management: Integrated enterprise risk process",
+        "Metrics & Targets: Scope 1, 2, and material Scope 3 tracking"
+      ],
+      "paragraphs": [
+        {
+          "role": "sectionHeading",
+          "content": "Task Force on Climate-related Financial Disclosures (TCFD) Index",
+          "bounding_regions": [
+            { "page_number": 61, "polygon": [72.0, 96.0, 744.0, 96.0, 744.0, 132.0, 72.0, 132.0] }
+          ]
+        }
+      ],
+      "tables": [
+        {
+          "row_count": 5,
+          "column_count": 3,
+          "cells": [
+            {"row_index": 0, "column_index": 0, "row_span": 1, "column_span": 1, "content": "Pillar", "kind": "columnHeader", "bounding_regions": [{"page_number": 61, "polygon": [72.0, 150.0, 240.0, 150.0, 240.0, 178.0, 72.0, 178.0]}]},
+            {"row_index": 0, "column_index": 1, "row_span": 1, "column_span": 1, "content": "Disclosure", "kind": "columnHeader", "bounding_regions": [{"page_number": 61, "polygon": [240.0, 150.0, 528.0, 150.0, 528.0, 178.0, 240.0, 178.0]}]},
+            {"row_index": 0, "column_index": 2, "row_span": 1, "column_span": 1, "content": "Reference", "kind": "columnHeader", "bounding_regions": [{"page_number": 61, "polygon": [528.0, 150.0, 744.0, 150.0, 744.0, 178.0, 528.0, 178.0]}]},
+
+            {"row_index": 1, "column_index": 0, "row_span": 1, "column_span": 1, "content": "Governance", "kind": "content", "bounding_regions": [{"page_number": 61, "polygon": [72.0, 178.0, 240.0, 178.0, 240.0, 206.0, 72.0, 206.0]}]},
+            {"row_index": 1, "column_index": 1, "row_span": 1, "column_span": 1, "content": "Board oversight of climate-related risks and opportunities", "kind": "content", "bounding_regions": [{"page_number": 61, "polygon": [240.0, 178.0, 528.0, 178.0, 528.0, 206.0, 240.0, 206.0]}]},
+            {"row_index": 1, "column_index": 2, "row_span": 1, "column_span": 1, "content": "TCFD p.61", "kind": "content", "bounding_regions": [{"page_number": 61, "polygon": [528.0, 178.0, 744.0, 178.0, 744.0, 206.0, 528.0, 206.0]}]},
+
+            {"row_index": 2, "column_index": 0, "row_span": 1, "column_span": 1, "content": "Strategy", "kind": "content", "bounding_regions": [{"page_number": 61, "polygon": [72.0, 206.0, 240.0, 206.0, 240.0, 234.0, 72.0, 234.0]}]},
+            {"row_index": 2, "column_index": 1, "row_span": 1, "column_span": 1, "content": "Climate scenarios assessed for resilience", "kind": "content", "bounding_regions": [{"page_number": 61, "polygon": [240.0, 206.0, 528.0, 206.0, 528.0, 234.0, 240.0, 234.0]}]},
+            {"row_index": 2, "column_index": 2, "row_span": 1, "column_span": 1, "content": "TCFD p.61", "kind": "content", "bounding_regions": [{"page_number": 61, "polygon": [528.0, 206.0, 744.0, 206.0, 744.0, 234.0, 528.0, 234.0]}]},
+
+            {"row_index": 3, "column_index": 0, "row_span": 1, "column_span": 1, "content": "Risk Management", "kind": "content", "bounding_regions": [{"page_number": 61, "polygon": [72.0, 234.0, 240.0, 234.0, 240.0, 262.0, 72.0, 262.0]}]},
+            {"row_index": 3, "column_index": 1, "row_span": 1, "column_span": 1, "content": "Integrated enterprise risk process", "kind": "content", "bounding_regions": [{"page_number": 61, "polygon": [240.0, 234.0, 528.0, 234.0, 528.0, 262.0, 240.0, 262.0]}]},
+            {"row_index": 3, "column_index": 2, "row_span": 1, "column_span": 1, "content": "TCFD p.61", "kind": "content", "bounding_regions": [{"page_number": 61, "polygon": [528.0, 234.0, 744.0, 234.0, 744.0, 262.0, 528.0, 262.0]}]},
+
+            {"row_index": 4, "column_index": 0, "row_span": 1, "column_span": 1, "content": "Metrics and Targets", "kind": "content", "bounding_regions": [{"page_number": 61, "polygon": [72.0, 262.0, 240.0, 262.0, 240.0, 290.0, 72.0, 290.0]}]},
+            {"row_index": 4, "column_index": 1, "row_span": 1, "column_span": 1, "content": "Scope 1, 2, and material Scope 3 tracking", "kind": "content", "bounding_regions": [{"page_number": 61, "polygon": [240.0, 262.0, 528.0, 262.0, 528.0, 290.0, 240.0, 290.0]}]},
+            {"row_index": 4, "column_index": 2, "row_span": 1, "column_span": 1, "content": "TCFD p.61", "kind": "content", "bounding_regions": [{"page_number": 61, "polygon": [528.0, 262.0, 744.0, 262.0, 744.0, 290.0, 528.0, 290.0]}]}
+          ],
+          "spans": [],
+          "bounding_regions": [
+            { "page_number": 61, "polygon": [72.0, 150.0, 744.0, 150.0, 744.0, 290.0, 72.0, 290.0] }
+          ]
+        }
+      ],
+      "selection_marks": [],
+      "barcodes": [],
+      "formulas": [],
+      "images": []
+    }
+  ]
+}

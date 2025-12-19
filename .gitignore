@@ -1,0 +1,32 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.whl
+*.egg-info/
+.build/
+.dist/
+.eggs/
+.tox/
+.mypy_cache/
+.pytest_cache/
+.coverage*
+htmlcov/
+.cache/
+
+# Environments
+.venv/
+.env
+.env.*
+
+# VS Code
+.vscode/
+
+# artifacts
+*.pdf
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
